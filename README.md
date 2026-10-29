@@ -1,4 +1,4 @@
-# CodeMentor AI
+# CodeSure AI
 
 An AI-powered Python code review and testing platform.
 
@@ -25,3 +25,5 @@ Never execute untrusted code directly inside the main application server. Code e
 ## Development Status
 Version: v0.0 - Project setup
 First supported language: Python
+
+
