@@ -1,0 +1,100 @@
+
+/* =====================================
+   CODESURE AI - ROBOT ANIMATIONS
+===================================== */
+
+/* Robot floating animation */
+.robot-illustration {
+  animation: robotFloat 3.5s ease-in-out infinite;
+  transform-origin: center;
+  overflow: visible;
+}
+
+@keyframes robotFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Glowing eyes */
+.robot-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eyeGlow 2s ease-in-out infinite;
+}
+
+@keyframes eyeGlow {
+  0%, 100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+
+  50% {
+    opacity: 0.65;
+    filter: brightness(1.8);
+  }
+}
+
+/* Rotating neon orbit */
+.robot-orbit {
+  transform-box: view-box;
+  transform-origin: 150px 220px;
+  animation: orbitRotate 7s linear infinite;
+}
+
+@keyframes orbitRotate {
+  from {
+    transform: rotate(-10deg);
+  }
+
+  to {
+    transform: rotate(350deg);
+  }
+}
+
+/* Floating code hologram */
+.code-hologram {
+  animation: hologramFloat 3s ease-in-out infinite;
+}
+
+@keyframes hologramFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+/* Background glow */
+.robot-glow {
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.9;
+    transform: scale(1.12);
+  }
+}
+
+/* Respect reduced motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .robot-illustration,
+  .robot-eyes,
+  .robot-orbit,
+  .code-hologram,
+  .robot-glow {
+    animation: none;
+  }
+}
